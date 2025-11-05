@@ -1,0 +1,19 @@
+age=int(input("enter the year="))# we took int casting from user input
+citizenship=str(input("choose your citizenship -indian,bhutani,nepali ="))#here we took str casting 
+qualifiacation=str(input("choose your qualification-10,12,grduation,pg,docr="))#we took again  str casting  here
+resident=str(input(" choose your resident- nri , indian="))  #     one more time we took str casting here
+
+if( age>=18): #we took condetion in if function for checking age criteria
+    if(citizenship=="indian"or citizenship=="bhutani" or "nepali"):# we again took condetion in if  function but this time for citizenship
+        if(qualifiacation=="10"  or qualifiacation=="12" or qualifiacation=="graduation" or qualifiacation=="pg" or qualifiacation=="docr"): # we took qualifiaction in if function
+            if(resident=="india" or resident=="nri"): # we took condetion in if function for residence
+                print("you are eligible", age,citizenship,qualifiacation,resident)
+
+            else:
+                print("you are above 18 but not resident of india ")
+        else:
+            print("you are above 18 but not quailified")    
+    else:
+        print("you are 18 but not citizen of india")
+else:
+    print("you are under 18 ,not eligible")
